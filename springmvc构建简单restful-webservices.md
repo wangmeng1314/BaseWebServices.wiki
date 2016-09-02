@@ -4,6 +4,7 @@
 
 #### 功能列表
 1. 配置spring-mvc正常运行的环境。
+
 >主要包括：在web.xml文件中配置spring的DipatcherServlet,在servlet-mvc.xml中配置注解扫描。（即controller的扫描配置）
 
 2.解析请求中的表单格式数据。（以两种方式进行解析）
