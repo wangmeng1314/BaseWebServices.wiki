@@ -4,4 +4,4 @@
 
 [模块二：利用反射实现业务寻址](https://github.com/wangmeng1314/BaseWebServices/wiki/%E6%A8%A1%E5%9D%97%E4%BA%8C%EF%BC%9A%E5%88%A9%E7%94%A8%E5%8F%8D%E5%B0%84%E5%AE%9E%E7%8E%B0%E4%B8%9A%E5%8A%A1%E5%AF%BB%E5%9D%80)
 
-[模块三:spring整合mybatis框架](https://github.com/wangmeng1314/BaseWebServices/wiki/%E6%A8%A1%E5%9D%97%E4%B8%89%EF%BC%9Aspring%E6%95%B4%E5%90%88mybatis)
+[模块三：spring整合mybatis框架](https://github.com/wangmeng1314/BaseWebServices/wiki/%E6%A8%A1%E5%9D%97%E4%B8%89%EF%BC%9Aspring%E6%95%B4%E5%90%88mybatis)
