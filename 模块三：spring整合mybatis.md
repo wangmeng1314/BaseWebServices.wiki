@@ -16,12 +16,13 @@
 了，它的sql防护墙也让我们的数据库安全多了一层保障。那么，我们只是配置了监控sql监控。在数据源的配置中加上
 
 `<!-- sql统计 -->
+
 <property name="filters" value="stat" />`
 
 即可。需要更多配置的同学可以去github上搜索druid，我想它的wiki足以解答你的所有问题。
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;当然，如何去查看监控的信息也是我们需要特别关注的一个点：看的方式很简单，阿里已经把监控的界面内置到了druid的界面中去，假设你的项目是在本地启动的，端口为tomcat默认端口8080.
-男需要访问的页面是：
+那你需要访问的页面是：
 
 `http://localhost:8080/druid/index.html`
 
