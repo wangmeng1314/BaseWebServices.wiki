@@ -15,9 +15,10 @@
 是阿里开源的druid数据源，有人问了，我们为何不采取spring自带的DriverManagerDataSource，道理很简单，它不支持数据库连接池。而且，druid为我们提供了强大的监控功能，可以监控sql、接口、甚至会话。甚至可以将这些信息保存起来，对于一个轻量级的系统来说，你知道的，那简直太nice
 了，它的sql防护墙也让我们的数据库安全多了一层保障。那么，我们只是配置了监控sql监控。在数据源的配置中加上
 
-`<!-- sql统计 -->
+`xml<!-- sql统计 -->
 
-<property name="filters" value="stat" />`
+<property name="filters" value="stat" />
+`
 
 即可。需要更多配置的同学可以去github上搜索druid，我想它的wiki足以解答你的所有问题。
 
